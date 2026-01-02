@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>420 Control Pro</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="leaf"><span></span><span></span><span></span></div>
+  <h2>Encendiendo el universo 420...</h2>
+</div>
+
+<header>
+  <nav>
+    <div class="logo">🌿 420 Control Pro</div>
+
+    <ul>
+      <li><a href="#home">Inicio</a></li>
+      <li><a href="#control">Control</a></li>
+      <li><a href="#stats">Estadisticas</a></li>
+      <li><a href="#goals">Logros</a></li>
+      <li><a href="#health">Salud</a></li>
+    </ul>
+
+    <button class="panic" onclick="panicMode()">Modo Panico</button>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Tu tiempo tu control tu 420 🌿</h1>
+  <p>Balance conciencia y estilo</p>
+
+  <h3 id="lastTime">Tiempo desde ultima sesion —</h3>
+  <h3 id="streak">Racha de control 0 dias</h3>
+
+  <button class="btn" onclick="scrollToControl()">Comenzar</button>
+</section>
+
+<section id="control" class="panel">
+  <h2>Registrar Sesion</h2>
+
+  <div class="card">
+
+<label>Metodo</label>
+<select id="method">
+<option>Porro</option>
+<option>Pipa</option>
+<option>Bong</option>
+<option>Edible</option>
+</select>
+
+<label>Intensidad</label>
+<input type="range" min="1" max="10" id="intensity">
+
+<label>Estado de animo</label>
+<select id="mood">
+<option>Relajado</option>
+<option>Estresado</option>
+<option>Triste</option>
+<option>Feliz</option>
+</select>
+
+<label>Motivo</label>
+<select id="reason">
+<option>Relax</option>
+<option>Dolor</option>
+<option>Ansiedad</option>
+<option>Social</option>
+<option>Jugar</option>
+<option>Codificar</option>
+</select>
+
+<button class="btn" onclick="registerSession()">Registrar</button>
+
+</div>
+</section>
+
+<section id="stats" class="panel">
+<h2>Estadisticas</h2>
+
+<div class="stats-box">
+<p>Hoy <span id="todayCount">0</span></p>
+<p>Semana <span id="weekCount">0</span></p>
+<p>Mes <span id="monthCount">0</span></p>
+</div>
+
+<canvas id="chart" width="300" height="300"></canvas>
+
+<h3>Historial</h3>
+<ul id="historyList"></ul>
+</section>
+
+<section id="goals" class="panel">
+<h2>Logros</h2>
+<ul class="goals" id="achievements"></ul>
+</section>
+
+<section id="health" class="panel">
+<h2>Consejos de salud</h2>
+<p id="healthTip">Controlar tambien es cuidarte 💚</p>
+</section>
+
+<footer>
+<p>🌿 420 Control Pro — Cuyorit0</p>
+<small>Balance y conciencia</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
